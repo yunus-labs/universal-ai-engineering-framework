@@ -1,0 +1,8 @@
+---
+description: Universal AI Engineering Framework baseline for this project
+alwaysApply: true
+---
+
+Read and follow `MASTER_INSTRUCTIONS.md` as the baseline engineering policy. Load the relevant detailed protocol from `protocols/` for the task. Confirm referenced files are accessible; never assume they were loaded.
+
+Inspect project instructions, repository status, architecture and tests before editing. Preserve existing working behaviour and user changes. Use TDD where practical, run relevant tests and report exact evidence. Security audits are read-only unless remediation is explicitly authorized. Do not perform destructive, production-impacting or paid actions without explicit approval.

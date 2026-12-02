@@ -1,0 +1,3 @@
+UAEF tool-specific package: Codex
+Contains only this tool's instruction entry point plus shared UAEF core files.
+Static package; the target application must be tested separately.

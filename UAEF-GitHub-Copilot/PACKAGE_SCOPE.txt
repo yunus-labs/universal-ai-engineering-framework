@@ -1,0 +1,2 @@
+UAEF tool-specific package: GitHub Copilot
+Contains the repository instructions and shared UAEF engineering guides for Copilot Chat.
